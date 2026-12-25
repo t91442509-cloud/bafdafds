@@ -1,0 +1,35 @@
+name: SmpRules
+version: 1.0.0
+main: kr.smp.SmpPlugin
+api-version: '26.3'
+commands:
+  home:
+    usage: /home [이름]
+  sethome:
+    usage: /sethome <이름>
+  delhome:
+    usage: /delhome <이름>
+  tpa:
+    usage: /tpa <플레이어>
+  tpaccept:
+    usage: /tpaccept [플레이어]
+  tpdeny:
+    usage: /tpdeny [플레이어]
+  totemreset:
+    usage: /totemreset <플레이어>
+    permission: smp.admin
+  pay:
+    usage: /pay <플레이어> <금액>
+  상점:
+    aliases: [shop]
+    usage: /상점
+  유저상점:
+    aliases: [market]
+    usage: /유저상점 [갯수] [가격]
+  tradeaccept:
+    usage: /tradeaccept <플레이어>
+  tradedeny:
+    usage: /tradedeny <플레이어>
+permissions:
+  smp.admin:
+    default: op
